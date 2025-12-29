@@ -1,0 +1,26 @@
+body {
+  background: linear-gradient(to bottom, #ffcfed, #ffffff, #ffcfed);
+  height: 100vh;
+  margin: 0;
+}
+
+#home{
+  margin: 100px;
+}
+#start{
+  color:white;
+  text-decoration: none;
+}
+#navbar {
+  background-color: #ffa2f4;
+}
+.dropdown{
+  background-color: #ffffff;
+  color: #ff36bc;
+}
+#game1 {
+text-decoration: none;
+}
+#startbutton{
+  background-color: #ffa2f4;
+}
